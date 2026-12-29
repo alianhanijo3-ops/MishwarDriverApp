@@ -26,8 +26,8 @@ import java.net.URL;
 
 public class MainActivity extends AppCompatActivity {
 
-    // ضع رابط 
-    private static final String FIREBASE_URL = "YOUR_FIREBASE_URL";
+    private static final String FIREBASE_URL = "https://deliverytracker-6c9e0-default-rtdb.firebaseio.com";
+
 
     private FusedLocationProviderClient fusedLocationClient;
     private LocationCallback locationCallback;
